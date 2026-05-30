@@ -1,0 +1,7 @@
+mqtt_host = "10.0.0.50"
+mqtt_port = 1883
+mqtt_user = ""
+mqtt_pass = ""
+device_id = "moon_temp"
+sensor_id = "moon-temp-001"
+log_dir   = "./moon_temp/logs"
